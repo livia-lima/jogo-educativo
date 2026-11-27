@@ -44,6 +44,10 @@
   },
   "name":"jogo-educativo",
   "resources":[
+    {"id":{"name":"obj_botao_creditos","path":"objects/obj_botao_creditos/obj_botao_creditos.yy",},},
+    {"id":{"name":"rm_creditos","path":"rooms/rm_creditos/rm_creditos.yy",},},
+    {"id":{"name":"spr_bg_creditos","path":"sprites/spr_bg_creditos/spr_bg_creditos.yy",},},
+    {"id":{"name":"spr_botao_creditos","path":"sprites/spr_botao_creditos/spr_botao_creditos.yy",},},
     {"id":{"name":"fnt_palavras_fase1","path":"fonts/fnt_palavras_fase1/fnt_palavras_fase1.yy",},},
     {"id":{"name":"PixelifySansRelatorio","path":"fonts/PixelifySansRelatorio/PixelifySansRelatorio.yy",},},
     {"id":{"name":"PixelifySansTitleRelatorio","path":"fonts/PixelifySansTitleRelatorio/PixelifySansTitleRelatorio.yy",},},
@@ -129,6 +133,7 @@
     {"id":{"name":"snd_voz_iniciar","path":"sounds/snd_voz_iniciar/snd_voz_iniciar.yy",},},
     {"id":{"name":"snd_voz_nome","path":"sounds/snd_voz_nome/snd_voz_nome.yy",},},
     {"id":{"name":"snd_voz_parabens","path":"sounds/snd_voz_parabens/snd_voz_parabens.yy",},},
+    {"id":{"name":"snd_voz_creditos","path":"sounds/snd_voz_creditos/snd_voz_creditos.yy",},},
     {"id":{"name":"snd_voz_ranking","path":"sounds/snd_voz_ranking/snd_voz_ranking.yy",},},
     {"id":{"name":"snd_voz_relatorio","path":"sounds/snd_voz_relatorio/snd_voz_relatorio.yy",},},
     {"id":{"name":"snd_voz_voltar_menu","path":"sounds/snd_voz_voltar_menu/snd_voz_voltar_menu.yy",},},
@@ -220,6 +225,7 @@
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
     {"roomId":{"name":"rm_start_screen","path":"rooms/rm_start_screen/rm_start_screen.yy",},},
+    {"roomId":{"name":"rm_creditos","path":"rooms/rm_creditos/rm_creditos.yy",},},
     {"roomId":{"name":"rm_nome","path":"rooms/rm_nome/rm_nome.yy",},},
     {"roomId":{"name":"rm_leaderboard","path":"rooms/rm_leaderboard/rm_leaderboard.yy",},},
     {"roomId":{"name":"rm_fase1_gameplay","path":"rooms/rm_fase1_gameplay/rm_fase1_gameplay.yy",},},
